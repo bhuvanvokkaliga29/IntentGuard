@@ -1,13 +1,8 @@
 # 🛡️ IntentGuard
 
 > ### **Semantic Authorization & Real-Time Control Layer for Autonomous Financial AI Agents**
-> **Razorpay AI Buildathon 2026 · Track 5 — Open Track**
 > *Working financial control platform with a production-oriented supervisory architecture.*
-
-> [!IMPORTANT]
-> 📁 **Official Submission Deliverables (Drive Link):**  
-> All primary submission collateral — including the **Pitch Video**, **Presentation Slides (PPT)**, **High-Resolution Architecture Diagram**, and **Engineering Report** — are accessible here:  
-> 🔗 **[Open IntentGuard Submission Drive Folder](https://drive.google.com/drive/folders/1AIyxBjPHNvt34e-GSlBprti9K33sl2ij?usp=sharing)**
+ 
 
 ---
 
